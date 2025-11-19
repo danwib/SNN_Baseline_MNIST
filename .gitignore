@@ -1,0 +1,46 @@
+# --- Python basics ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Project-specific stuff ---
+
+# Datasets (MNIST / N-MNIST, caches, etc.)
+data/
+!data/.gitkeep
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Cached figures / plots
+figures/
+!figures/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build / packaging
+dist/
+build/
+*.egg-info/

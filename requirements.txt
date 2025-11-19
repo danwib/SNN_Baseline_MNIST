@@ -1,0 +1,10 @@
+torch
+torchvision
+snntorch
+numpy
+matplotlib
+tqdm
+h5py
+pandas
+requests
+tonic
